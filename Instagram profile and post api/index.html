@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Instagram Post Fetcher</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+  <body class="bg-black/20 min-h-screen px-5">
+    <div class="w-full rounded-2xl mt-4">
+      <div class="grid grid-cols-12 gap-6">
+        <div class="col-span-4">
+          <h1 class="text-2xl font-bold text-center text-blue-800 mb-6">
+            Instagram Post View
+          </h1>
+          <label class="text-sm font-bold text-gray-700">
+            Instagram Username :
+          </label>
+
+          <div class="flex px-1 border rounded-lg items-center">
+            <input
+              id="inp"
+              type="text"
+              placeholder="Enter username"
+              class="w-full px-4 py-2"
+            />
+
+            <!-- <button
+              id="btn"
+              class="cursor-pointer text-black py-2 font-semibold"
+            >
+              S
+            </button> -->
+
+            <img
+              id="btn"
+              src="https://img.icons8.com/?size=100&id=132&format=png&color=000000"
+              class="cursor-pointer text-black py-2 font-semibold h-12"
+            />
+          </div>
+          <h1 class="text-base font-semibold text-center py-5">
+            Design and develope by
+            <span
+              class="text-blue-500 border-b hover:text-red-500 cursor-pointer"
+              ><a href="https://mahmudul-hassan.vercel.app/" target="_blank"
+                >Mahmudul Hassan</a
+              ></span
+            >
+          </h1>
+        </div>
+
+        <div
+          id="profile"
+          class="rounded-lg p-6 text-sm text-gray-700 col-span-8"
+        ></div>
+      </div>
+
+      <div id="posts" class="mt-10 rounded-lg"></div>
+
+      <div id="loading" style="display: none">
+        <div class="flex justify-center items-center py-10">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+            <circle
+              cx="12"
+              cy="12"
+              r="10"
+              stroke="#6366f1"
+              stroke-width="4"
+              opacity="0.3"
+            />
+            <path
+              d="M22 12a10 10 0 0 1-10 10"
+              stroke="#6366f1"
+              stroke-width="4"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                from="0 12 12"
+                to="360 12 12"
+                dur="1s"
+                repeatCount="indefinite"
+              />
+            </path>
+          </svg>
+          <p class="ml-3 text-indigo-500 font-semibold">Loading...</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
